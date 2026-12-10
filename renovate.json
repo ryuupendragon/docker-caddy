@@ -1,6 +1,35 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended"
+  "extends": ["config:recommended"],
+  "prHourlyLimit": 0,
+  "prConcurrentLimit": 0,
+  "hostRules": [
+    {
+      "matchHost": "docker.io",
+      "hostType": "docker",
+      "username": "{{ vars.DOCKERHUB_USERNAME }}",
+      "password": "{{ secrets.DOCKERHUB_TOKEN }}",
+      "concurrentRequestLimit": 2
+    },
+    {
+        "matchHost": "dhi.io",
+        "hostType": "docker",
+        "username": "{{ vars.DOCKERHUB_USERNAME }}",
+        "password": "{{ secrets.DOCKERHUB_TOKEN }}",
+        "concurrentRequestLimit": 2
+    },
+    {
+        "matchHost": "github.com",
+        "concurrentRequestLimit": 1,
+        "maxRequestsPerSecond": 8
+    }
+  ],
+  "platformAutomerge": true,
+  "packageRules": [
+    {
+      "description": "Automerge non-major updates",
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "automerge": true
+    }
   ]
 }
