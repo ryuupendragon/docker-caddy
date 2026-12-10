@@ -7,14 +7,14 @@
     {
       "matchHost": "docker.io",
       "hostType": "docker",
-      "username": "{{ vars.DOCKERHUB_USERNAME }}",
+      "username": "ryuupendragon",
       "password": "{{ secrets.DOCKERHUB_TOKEN }}",
       "concurrentRequestLimit": 2
     },
     {
         "matchHost": "dhi.io",
         "hostType": "docker",
-        "username": "{{ vars.DOCKERHUB_USERNAME }}",
+        "username": "ryuupendragon",
         "password": "{{ secrets.DOCKERHUB_TOKEN }}",
         "concurrentRequestLimit": 2
     },
