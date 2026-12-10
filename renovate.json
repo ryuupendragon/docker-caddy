@@ -8,14 +8,14 @@
       "matchHost": "docker.io",
       "hostType": "docker",
       "username": "ryuupendragon",
-      "password": "{{ secrets.DOCKERHUB_TOKEN }}",
+      "token": "{{ secrets.DOCKERHUB_TOKEN }}",
       "concurrentRequestLimit": 2
     },
     {
         "matchHost": "dhi.io",
         "hostType": "docker",
         "username": "ryuupendragon",
-        "password": "{{ secrets.DOCKERHUB_TOKEN }}",
+        "token": "{{ secrets.DOCKERHUB_TOKEN }}",
         "concurrentRequestLimit": 2
     },
     {
