@@ -6,6 +6,6 @@ RUN xcaddy build \
     --with github.com/hslatman/caddy-crowdsec-bouncer/layer4 \
     --with github.com/hslatman/caddy-crowdsec-bouncer/appsec
 
-FROM dhi.io/caddy:2.11.9@sha256:8ac4d0caaf1f95a9d9a2e9ed115aef84cd0bfd4a289b0ebb80bc5f954b7867e5
+FROM dhi.io/caddy:2.11.9@sha256:c8de33b600c58af4695b8192b72a0edaa2a3728fa949c578471e0b28dd3ce6fe
 
 COPY --from=builder /usr/bin/caddy /usr/bin/caddy
